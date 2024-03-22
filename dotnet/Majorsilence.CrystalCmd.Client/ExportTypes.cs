@@ -1,5 +1,8 @@
-﻿namespace Majorsilence.CrystalCmd.Client
+﻿using System;
+
+namespace Majorsilence.CrystalCmd.Client
 {
+    [Obsolete("This enum is obsolete, use Majorsilence.CrystalCmd.Common.ExportTypes instead.")]
     public enum ExportTypes
     {
         CSV,
